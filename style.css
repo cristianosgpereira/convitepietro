@@ -1,0 +1,125 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #1f5724;
+  color: #000000;
+}
+
+.container {
+  width: 500px;
+  height: 600px;
+  margin: 0px auto;
+  padding: 20px;
+  background: #51df74b4;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+#meuTexto {
+
+  text-align: center;
+  color: black;
+  font-size: 40px;
+  font-weight: bolder;
+
+}
+
+h2 {
+  text-align: center;
+  font-size: 40px;
+}
+
+h3 {
+  text-align: center;
+  font-size: 20px;
+}
+
+p {
+  text-align: center;
+  color: black;
+  cursor: pointer;
+  padding: 3px;
+}
+
+
+#countdown {
+  font-size: 1.5em;
+  text-align: center;
+  margin-top: 1px;
+}
+
+
+
+button {
+  display: block;
+  text-align: center;
+  margin: 2px auto;
+  padding: 5px;
+  background-color: #4CAF50;
+  color: black;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bolder;
+}
+
+button:hover {
+  background-color: #165c1a;
+}
+
+a {
+  color: black;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+  color: rgb(27, 2, 2);
+}
+
+.image-container {
+  position: relative;
+  width: 100%;
+  height: 63%;
+  border-radius: 10px;
+  background-image: url('imagens/mundo-dos-macacos.jpg');
+  /* Imagem inicial */
+  background-size: 100% 100%;
+  /* Ajusta a imagem ao tamanho do elemento */
+}
+
+.pisca {
+  animation: pisca-pisca 3s linear infinite;
+}
+
+@keyframes pisca-pisca {
+  0% {
+    opacity: 1;
+  }
+
+  50% {
+    opacity: 0;
+  }
+
+  100% {
+    opacity: 1;
+  }
+
+}
+
+@media (max-width:768px) {
+
+  .container {
+    margin: 50px;
+    width: 80%;
+    height: 90vh;
+    padding: 10px;
+  }
+
+}
