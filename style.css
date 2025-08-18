@@ -116,10 +116,11 @@ a:hover {
 @media (max-width:768px) {
 
   .container {
-    margin: 50px;
-    width: 80%;
-    height: 90vh;
+     margin: 5px;
+    width: auto;
+    height: 100vh;
     padding: 10px;
   }
+
 
 }
